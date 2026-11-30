@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RR Assistant H24 is a private personal archiving and indexing utility for authorized documents stored in Google Drive.">
+  <title>RR Assistant H24</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#5f6b7a; --line:#dbe2ea; --accent:#315f78; --paper:#ffffff; --wash:#f4f7fa; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--wash); color:var(--ink); font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { width:min(780px,calc(100% - 32px)); margin:48px auto; padding:clamp(28px,6vw,64px); background:var(--paper); border:1px solid var(--line); border-radius:20px; box-shadow:0 18px 50px rgba(23,32,51,.08); }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:.25rem 0 .75rem; font-size:clamp(2.25rem,7vw,4.6rem); line-height:1; letter-spacing:-.045em; }
+    h2 { margin:2.4rem 0 .6rem; font-size:1.25rem; }
+    p { margin:.65rem 0; }
+    .lede { color:var(--muted); font-size:1.16rem; }
+    .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:2rem 0; }
+    .fact { padding:16px; border:1px solid var(--line); border-radius:14px; background:#fbfcfd; }
+    .fact strong { display:block; margin-bottom:4px; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--line); color:var(--muted); font-size:.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Private personal utility</div>
+    <h1>RR Assistant H24</h1>
+    <p class="lede">A personal, non-commercial system for importing, organizing, and indexing documents that its owner is authorized to archive.</p>
+
+    <div class="facts" aria-label="Key properties">
+      <div class="fact"><strong>Private use</strong>Not offered to the public or other users.</div>
+      <div class="fact"><strong>Dedicated storage</strong>Documents remain in the owner's RR_Assistant_H24 Google Drive folder.</div>
+      <div class="fact"><strong>No advertising</strong>No analytics, advertising, tracking, or sale of user data.</div>
+    </div>
+
+    <h2>What the application does</h2>
+    <p>RR Assistant H24 uses Rclone and the Google Drive API to transfer authorized documents, maintain indexes, record processing status, and produce operational reports. Its configured workflows are restricted to the dedicated <strong>RR_Assistant_H24</strong> folder.</p>
+
+    <h2>Access and control</h2>
+    <p>The application runs under a dedicated least-privilege Windows account. The owner can revoke Google access at any time from the security settings of the connected Google Account.</p>
+
+    <h2>Privacy</h2>
+    <p>Details about Google user data, storage, retention, and security are provided in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <footer>RR Assistant H24 is a private project. Support contact information is displayed on its Google OAuth consent screen.</footer>
+  </main>
+</body>
+</html>
+
